@@ -6,7 +6,7 @@
 
 # ALEJANDRO DE LUQUE
 
-### ASIR Student · Systems & Networks · Cybersecurity
+### ASIR Student · Systems & Networks · Cybersecurity (Blue Team)
 
 **Building systems. Breaking things in labs. Documenting what I learn.**
 
@@ -22,7 +22,7 @@
 
 I'm studying **Administración de Sistemas Informáticos en Red (ASIR)** at Escola Palcam in Barcelona, with a practical interest in Linux administration, networking and cybersecurity. I learn by building labs, testing configurations and writing down reproducible steps.
 
-**Currently:** Looking for an **FCT internship** where I can contribute, learn from an IT team and develop hands-on experience.
+**Currently:** Finishing ASIR and starting my **FCT internship as a SOC analyst (L1) in January 2027**. In the meantime I build and publish the tools I use to study.
 
 ## ◈ Featured projects
 
@@ -30,7 +30,59 @@ I'm studying **Administración de Sistemas Informáticos en Red (ASIR)** at Esco
 <tr>
 <td width="50%" valign="top">
 
-### 🔴 SentinelOps
+### 🔴 CiberRuta
+**Free guided cybersecurity mentor (web app)**
+
+Pick a specialty and it tells you what to study each day: guided sessions with embedded video, spaced repetition, certification readiness diagnosis and note templates. No backend and no account: everything stays in the browser. Optional AI.
+
+`JavaScript` `No backend` `Spaced repetition` `GitHub Actions`
+
+[Open app →](https://kyyroxxx.github.io/ciberruta/) · [Repository →](https://github.com/KyyroxxX/ciberruta)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Breaker x Fixer
+**Hands-on cybersecurity learning platform**
+
+Offensive and defensive paths, CTF challenges, machine writeups, user accounts with scores and leaderboard, a practice terminal and a real Linux running in the browser. Recently redesigned from scratch.
+
+`CTF` `Writeups` `JavaScript` `Supabase`
+
+[Visit website →](https://breakerxfixer.online/) · [Repository →](https://github.com/KyyroxxX/breakerxfixer.github.io)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Damm KnowledgeOps
+**MetròpolisFPLab challenge · serverless AWS architecture**
+
+Proposal and architecture for a platform that manages industrial plant knowledge: operator training, guided incident troubleshooting and a RAG assistant that abstains and escalates to a human on safety-critical work. Synthetic data only.
+
+`AWS Bedrock` `RAG` `Lambda` `Cognito` `Terraform`
+
+[Open repository →](https://github.com/KyyroxxX/damm-knowledgeops)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Weather Report Solutions
+**Secure cloud architecture on AWS**
+
+Simulated production environment for a SaaS platform: segmented network, hardened Linux servers (CIS Level 1), SIEM with Wazuh, network detection with Suricata and a DevSecOps pipeline that scans every change.
+
+`AWS` `Wazuh` `Suricata` `Trivy · Semgrep · Checkov`
+
+[Open repository →](https://github.com/KyyroxxX/Cloud-Proyect-Weather-Report)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ SentinelOps
 **Linux Infrastructure Observability Lab**
 
 A Docker Compose monitoring stack using Prometheus, Grafana and Node Exporter. Includes host metrics, provisioned dashboards, persistent data and setup documentation.
@@ -49,26 +101,6 @@ Technical notes and practical learning material from cybersecurity and pentestin
 `Web Security` `Recon` `CTF`
 
 [Open repository →](https://github.com/KyyroxxX/CiberSecurity-Pentesting)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Personal Portfolio
-
-My personal web space and project presentation.
-
-[Visit portfolio →](https://i4mk1r0x.breakerxfixer.online)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Breaker x Fixer
-
-Personal web project.
-
-[Visit website →](https://breakerxfixer.online/)
 
 </td>
 </tr>
@@ -107,8 +139,9 @@ A Windows AD lab project focused on identity administration, PowerShell automati
 | Systems | Linux, Windows, administration and troubleshooting |
 | Networking | TCP/IP, DNS, DHCP, routing, VLANs and firewalls |
 | Security | Web security, reconnaissance, vulnerability assessment and lab practice |
+| Detection & monitoring | Log analysis, Wazuh, Suricata, Prometheus and Grafana |
 | Automation | Bash, Python and PowerShell fundamentals |
-| Cloud | Learning AWS fundamentals and cloud security |
+| Cloud | AWS fundamentals, network segmentation, hardening and cloud security |
 
 ## ◈ Certification
 
@@ -122,9 +155,9 @@ A Windows AD lab project focused on identity administration, PowerShell automati
 
 ## ◈ Currently learning
 
-- [ ] Deepen Linux administration and networking fundamentals
+- [ ] SOC fundamentals: triage, SIEM queries, Windows logs and MITRE ATT&CK
 - [ ] Build and document reproducible infrastructure/security labs
-- [ ] Develop Python and Bash automation skills
+- [ ] Develop Python, Bash and PowerShell automation skills
 - [ ] Continue exploring cloud security and AWS
 
 ## ◈ Contact
